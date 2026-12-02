@@ -2,6 +2,8 @@
 
 Wider part action windows (the right-click window of a part) for Kerbal Space Program 1.12.
 
+Forum thread: https://forum.kerbalspaceprogram.com/topic/232268-112x-wider-paw-010-wider-part-action-windows-long-captions-shrink-to-fit-instead-of-being-cut-off/
+
 The stock window has a fixed width, and long one-line captions — event buttons such as Kerbalism experiments ("BEEP: Low Orbit
 Biome Scan: stopped"), toggles, field names — are cut off with an ellipsis. Translations into longer languages make it worse.
 
