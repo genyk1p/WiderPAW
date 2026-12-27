@@ -34,7 +34,7 @@ On the first windows of a session the mod writes a few lines about the window la
 
 ## Installation
 
-- **CKAN:** search for "Wider PAW" (once it is indexed).
+- **CKAN:** search for "Wider PAW".
 - **By hand:** download the zip from [Releases](https://github.com/genyk1p/WiderPAW/releases) and copy `GameData/WiderPAW` into
   the game's `GameData` folder. Install Harmony 2 as well if you do not have it yet.
 
